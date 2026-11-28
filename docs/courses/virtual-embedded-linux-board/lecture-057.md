@@ -1,0 +1,13 @@
+# Lecture 057
+
+<!-- Replace the heading with the actual lecture title. -->
+
+Course: [Virtual Embedded Linux Board](https://www.udemy.com/course/virtual-embedded-linux-board/)
+
+## Transcript
+
+<!-- Add your privately retained transcript here if permitted by the course terms. -->
+
+## Personal notes
+
+<!-- Add your own explanations, commands and observations. -->
